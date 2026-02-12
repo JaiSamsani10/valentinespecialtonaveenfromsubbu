@@ -1,0 +1,106 @@
+body{
+  margin:0;
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(to right,#ff758c,#ff7eb3);
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  height:100vh;
+  text-align:center;
+}
+
+.center-card{
+  background:white;
+  padding:40px;
+  width:400px;
+  border-radius:20px;
+  box-shadow:0 10px 30px rgba(0,0,0,0.2);
+}
+
+.heart{
+  font-size:50px;
+}
+
+.btn-group{
+  margin-top:20px;
+}
+
+button{
+  padding:12px 25px;
+  margin:10px;
+  border:none;
+  border-radius:30px;
+  cursor:pointer;
+  font-size:16px;
+  transition:0.3s;
+}
+
+/* YES Button */
+.yes-btn{
+  background:#ff4d6d;
+  color:white;
+}
+
+.yes-btn:hover{
+  background:#ff1e4d;
+  transform:scale(1.1);
+}
+
+/* NO Button */
+.no-btn{
+  background:#ccc;
+}
+
+/* Stylish Moment Button */
+.moment-btn{
+  background:linear-gradient(45deg,#ff416c,#ff4b2b);
+  color:white;
+  font-weight:bold;
+  box-shadow:0 5px 15px rgba(0,0,0,0.3);
+}
+
+.moment-btn:hover{
+  transform:scale(1.1);
+}
+
+/* Gallery Page */
+
+.gallery-container{
+  text-align:center;
+}
+
+.photo{
+  background:white;
+  padding:50px;
+  margin:20px auto;
+  width:300px;
+  border-radius:20px;
+  box-shadow:0 5px 20px rgba(0,0,0,0.2);
+  font-size:20px;
+  opacity:0;
+  animation:fadeIn 2s forwards;
+}
+
+.photo:nth-child(1){
+  animation-delay:1s;
+}
+
+.photo:nth-child(2){
+  animation-delay:4s;
+}
+
+@keyframes fadeIn{
+  from{
+    opacity:0;
+    transform:translateY(50px);
+  }
+  to{
+    opacity:1;
+    transform:translateY(0);
+  }
+}
+
+.small-text{
+  font-size:12px;
+  margin-top:10px;
+}

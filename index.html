@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Be My Valentine</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="center-card">
+  <div class="heart">❤️</div>
+  <h2>Naveen, will you be my Valentine?</h2>
+
+  <div class="btn-group">
+    <button class="yes-btn" onclick="location.href='success.html'">Yes</button>
+    <button class="no-btn" id="noBtn">No</button>
+  </div>
+
+  <p class="small-text">Don't waste your time to follow the No 😏</p>
+</div>
+
+<script>
+const noBtn = document.getElementById("noBtn");
+
+noBtn.addEventListener("mouseover", function(){
+  const x = Math.random()*200 - 100;
+  const y = Math.random()*200 - 100;
+  noBtn.style.transform = `translate(${x}px, ${y}px)`;
+});
+</script>
+
+</body>
+</html>

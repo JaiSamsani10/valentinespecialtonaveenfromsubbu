@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Our Moments</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="memories-body">
+
+<div class="card">
+  <h1>Yaaahhh! Be my forever valentine!</h1>
+  <button onclick="showMemories()">See the moments</button>
+</div>
+
+<div id="gallery" class="gallery hidden">
+  <div class="photo-card">
+    <img src="images/photo1.jpg">
+    <p>Our first meet ❤️</p>
+  </div>
+
+  <div class="photo-card">
+    <img src="images/photo2.jpg">
+    <p>Pre wedding shoot 💕</p>
+  </div>
+</div>
+
+<script>
+function showMemories() {
+  document.getElementById("gallery").classList.remove("hidden");
+}
+</script>
+
+</body>
+</html>
